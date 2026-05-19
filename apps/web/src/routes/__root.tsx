@@ -10,7 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { TanStackRouterDevtools } from "@tanstack/react-router-devtools";
 import { createServerFn } from "@tanstack/react-start";
-import { Toaster } from "@yt-client-apple-system/ui/components/sonner";
+import { Toaster } from "@itube/ui/components/sonner";
 
 import { authClient } from "@/lib/auth-client";
 import { getToken } from "@/lib/auth-server";

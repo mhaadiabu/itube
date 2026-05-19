@@ -5,7 +5,7 @@ import { config } from "dotenv";
 config({ path: "./.env" });
 config({ path: "../../apps/web/.env" });
 
-const app = await alchemy("yt-client-apple-system");
+const app = await alchemy("itube");
 
 export const web = await TanStackStart("web", {
   cwd: "../../apps/web",

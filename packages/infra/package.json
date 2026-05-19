@@ -1,5 +1,5 @@
 {
-  "name": "@yt-client-apple-system/infra",
+  "name": "@itube/infra",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@yt-client-apple-system/config": "workspace:*",
+    "@itube/config": "workspace:*",
     "alchemy": "catalog:",
     "typescript": "catalog:"
   }

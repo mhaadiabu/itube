@@ -1,5 +1,5 @@
 {
-  "name": "@yt-client-apple-system/ui",
+  "name": "@itube/ui",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@types/react": "^19.2.10",
     "@types/react-dom": "catalog:",
-    "@yt-client-apple-system/config": "workspace:*",
+    "@itube/config": "workspace:*",
     "tailwindcss": "^4.1.18",
     "typescript": "catalog:"
   }

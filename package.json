@@ -1,5 +1,5 @@
 {
-  "name": "yt-client-apple-system",
+  "name": "itube",
   "private": true,
   "workspaces": [
     "apps/*",
@@ -11,20 +11,20 @@
     "build": "turbo build",
     "check-types": "turbo check-types",
     "dev:web": "turbo -F web dev",
-    "dev:server": "turbo -F @yt-client-apple-system/backend dev",
-    "dev:setup": "turbo -F @yt-client-apple-system/backend dev:setup",
-    "deploy": "turbo -F @yt-client-apple-system/infra deploy",
-    "destroy": "turbo -F @yt-client-apple-system/infra destroy",
+    "dev:server": "turbo -F @itube/backend dev",
+    "dev:setup": "turbo -F @itube/backend dev:setup",
+    "deploy": "turbo -F @itube/infra deploy",
+    "destroy": "turbo -F @itube/infra destroy",
     "check": "oxlint && oxfmt --write"
   },
   "dependencies": {
-    "@yt-client-apple-system/env": "workspace:*",
+    "@itube/env": "workspace:*",
     "dotenv": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20251213.0",
-    "@yt-client-apple-system/config": "workspace:*",
+    "@itube/config": "workspace:*",
     "oxfmt": "^0.46.0",
     "oxlint": "^1.61.0",
     "turbo": "^2.8.12",

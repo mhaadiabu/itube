@@ -1,8 +1,8 @@
 import { useForm } from "@tanstack/react-form";
 import { useNavigate } from "@tanstack/react-router";
-import { Button } from "@yt-client-apple-system/ui/components/button";
-import { Input } from "@yt-client-apple-system/ui/components/input";
-import { Label } from "@yt-client-apple-system/ui/components/label";
+import { Button } from "@itube/ui/components/button";
+import { Input } from "@itube/ui/components/input";
+import { Label } from "@itube/ui/components/label";
 import { toast } from "sonner";
 import z from "zod";
 

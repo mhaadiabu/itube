@@ -21,7 +21,7 @@
     "noUncheckedSideEffectImports": true,
     "paths": {
       "@/*": ["./src/*"],
-      "@yt-client-apple-system/ui/*": ["../../packages/ui/src/*"]
+      "@itube/ui/*": ["../../packages/ui/src/*"]
     }
   }
 }

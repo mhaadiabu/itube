@@ -12,11 +12,11 @@
   },
   "iconLibrary": "lucide",
   "aliases": {
-    "components": "@yt-client-apple-system/ui/components",
-    "utils": "@yt-client-apple-system/ui/lib/utils",
-    "hooks": "@yt-client-apple-system/ui/hooks",
-    "lib": "@yt-client-apple-system/ui/lib",
-    "ui": "@yt-client-apple-system/ui/components"
+    "components": "@itube/ui/components",
+    "utils": "@itube/ui/lib/utils",
+    "hooks": "@itube/ui/hooks",
+    "lib": "@itube/ui/lib",
+    "ui": "@itube/ui/components"
   },
   "menuColor": "default",
   "menuAccent": "subtle",

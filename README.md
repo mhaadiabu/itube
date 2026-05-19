@@ -1,4 +1,4 @@
-# yt-client-apple-system
+# itube
 
 This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines React, TanStack Start, Convex, and more.
 
@@ -61,7 +61,7 @@ npx shadcn@latest add accordion dialog popover sheet table -c packages/ui
 Import shared components like this:
 
 ```tsx
-import { Button } from "@yt-client-apple-system/ui/components/button";
+import { Button } from "@itube/ui/components/button";
 ```
 
 ### Add app-specific blocks
@@ -84,7 +84,7 @@ For more details, see the guide on [Deploying to Cloudflare with Alchemy](https:
 ## Project Structure
 
 ```
-yt-client-apple-system/
+itube/
 ├── apps/
 │   ├── web/         # Frontend application (React + TanStack Start)
 ├── packages/

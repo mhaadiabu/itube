@@ -1,5 +1,5 @@
 {
-  "name": "@yt-client-apple-system/env",
+  "name": "@itube/env",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -12,8 +12,8 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@yt-client-apple-system/config": "workspace:*",
-    "@yt-client-apple-system/infra": "workspace:*",
+    "@itube/config": "workspace:*",
+    "@itube/infra": "workspace:*",
     "typescript": "catalog:"
   }
 }

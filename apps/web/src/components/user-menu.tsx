@@ -1,5 +1,5 @@
-import { api } from "@yt-client-apple-system/backend/convex/_generated/api";
-import { Button } from "@yt-client-apple-system/ui/components/button";
+import { api } from "@itube/backend/convex/_generated/api";
+import { Button } from "@itube/ui/components/button";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -8,7 +8,7 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@yt-client-apple-system/ui/components/dropdown-menu";
+} from "@itube/ui/components/dropdown-menu";
 import { useQuery } from "convex/react";
 
 import { authClient } from "@/lib/auth-client";
